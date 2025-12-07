@@ -1,0 +1,117 @@
+﻿@{
+    ViewData["Title"] = "Bangla Gadget | Home";
+}
+
+<!-- Hero Section -->
+<section class="bg-dark text-light text-center py-5 mb-5" style="background: linear-gradient(135deg, #007bff, #6610f2);">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Welcome to <span class="text-warning">Bangla Gadget</span></h1>
+        <p class="lead mb-4">Your one-stop shop for the latest gadgets, electronics, and accessories in Bangladesh.</p>
+        <a asp-controller="Devices" asp-action="Index" class="btn btn-warning btn-lg px-4 shadow">
+            <i class="bi bi-shop"></i> Explore Devices
+        </a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="container mb-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <img src="~/images/banner.jpg" alt="Gadgets" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3 text-primary">About Bangla Gadget</h2>
+            <p class="text-muted fs-5">
+                Bangla Gadget is a modern electronics hub based in Bangladesh.
+                We provide a wide range of mobile phones, laptops, accessories, and smart devices from trusted brands.
+                Whether you're a student, gamer, or tech lover — we’ve got you covered.
+            </p>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-check-circle text-success"></i> 100% Genuine Products</li>
+                <li><i class="bi bi-check-circle text-success"></i> Fast Delivery Across Bangladesh</li>
+                <li><i class="bi bi-check-circle text-success"></i> Easy Returns and Warranty Support</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Devices Section -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-dark">Featured Devices</h2>
+            <p class="text-muted">Explore our latest and most popular gadgets</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                    <img src="~/images/iphone.jpeg" class="card-img-top" alt="iPhone 15" height="300" width="auto">
+                    <div class="card-body">
+                        <h5 class="card-title">iPhone 15 Pro Max</h5>
+                        <p class="text-muted mb-2">Category: Smartphone</p>
+                        <p class="fw-semibold text-success mb-3">৳ 189,999</p>
+                        <a href="#" class="btn btn-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                    <img src="~/images/s24.jpeg" class="card-img-top" alt="Samsung Galaxy S24" height="300" width="auto">
+                    <div class="card-body">
+                        <h5 class="card-title">Samsung Galaxy S24 Ultra</h5>
+                        <p class="text-muted mb-2">Category: Smartphone</p>
+                        <p class="fw-semibold text-success mb-3">৳ 175,500</p>
+                        <a href="#" class="btn btn-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0">
+                    <img src="~/images/macbook.jpeg" class="card-img-top" alt="MacBook Air M2" height="300" width="auto">
+                    <div class="card-body">
+                        <h5 class="card-title">MacBook Air M2</h5>
+                        <p class="text-muted mb-2">Category: Laptop</p>
+                        <p class="fw-semibold text-success mb-3">৳ 145,999</p>
+                        <a href="#" class="btn btn-primary w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5 text-primary">Why Choose Bangla Gadget?</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-4 h-100">
+                    <i class="bi bi-truck fs-1 text-warning mb-3"></i>
+                    <h5 class="fw-semibold">Fast Delivery</h5>
+                    <p class="text-muted">Get your gadgets delivered to your doorstep within 48 hours anywhere in Bangladesh.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-4 h-100">
+                    <i class="bi bi-shield-check fs-1 text-warning mb-3"></i>
+                    <h5 class="fw-semibold">Warranty Support</h5>
+                    <p class="text-muted">All products come with official brand warranty and after-sales support.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm p-4 h-100">
+                    <i class="bi bi-headset fs-1 text-warning mb-3"></i>
+                    <h5 class="fw-semibold">24/7 Customer Service</h5>
+                    <p class="text-muted">Our dedicated support team is always ready to help you with any queries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center py-4 mt-5">
+    <p class="mb-0">© 2025 <strong>Bangla Gadget</strong>. All rights reserved. | Developed with ❤️ in Bangladesh</p>
+</footer>
